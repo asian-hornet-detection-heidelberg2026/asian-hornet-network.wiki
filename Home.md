@@ -36,7 +36,7 @@ Architecture lead: Prudhvi
 - [[References]]
 - [[AI Usage Log]]
 
-## State of the art (one page per subsystem)
+## State of the art ( 1 page/ system)
 
 1. [[SotA 1 Sensing]]
 2. [[SotA 2 Power]]
